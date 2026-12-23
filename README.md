@@ -1,8 +1,18 @@
 # homebridge-popur
 
+[![npm version](https://img.shields.io/npm/v/homebridge-popur?color=green)](https://www.npmjs.com/package/homebridge-popur)
+[![npm downloads](https://img.shields.io/npm/dm/homebridge-popur?color=blue)](https://www.npmjs.com/package/homebridge-popur)
+![Homebridge](https://img.shields.io/badge/Homebridge-compatible-007AFF)
+![Node 18+](https://img.shields.io/badge/Node-18%20%7C%2020%20%7C%2022%20%7C%2024-339933?logo=node.js&logoColor=white)
+[![License MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 A [Homebridge](https://homebridge.io) plugin that brings **Popur** self-cleaning cat litter
 boxes into Apple HomeKit. Developed and tested against the **Popur X5**, but every device on
 your Popur account is discovered automatically, so other models should work too.
+
+<a href="docs/popur-flow.svg">
+  <img src="docs/popur-flow.svg" alt="Homebridge Popur integration flow: HTTP auth and status polling to Popur cloud, MQTT command channel, and four HomeKit tiles" width="900" />
+</a>
 
 > ⚠️ **Unofficial & cloud-dependent.** Popur boxes have no local API. This plugin talks to
 > Popur's cloud (`cloud.popur.com.cn`) using the same protocol the official app uses,
